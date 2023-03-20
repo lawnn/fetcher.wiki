@@ -1,4 +1,3 @@
-# bitflyer
 ## import
 ```
 from fetcher.bitflyer import bf_get_historical, bf_get_trades
