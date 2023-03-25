@@ -22,7 +22,7 @@ bf_get_historical(st_date: str, symbol: str = 'FX_BTC_JPY', period: str = 'm',
 
 ## 取引履歴
 ```
-bf_get_trades(st_date: str, end_date: str, symbol: str = 'FX_BTC_JPY', output_dir: str = None,
+bf_get_trades(st_date: str, end_date: str = None, symbol: str = 'FX_BTC_JPY', output_dir: str = None,
                     request_interval: float = 0.6) -> None:
 ```
 ### 引数
